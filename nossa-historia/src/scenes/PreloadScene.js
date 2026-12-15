@@ -29,20 +29,20 @@ export default class PreloadScene extends Phaser.Scene {
       barra.width = Math.round(largura * valor);
     });
 
-    this.load.image('phase3-room-boy', '/assets/chapter3/quarto-menino.png');
-    this.load.image('phase3-room-girl', '/assets/chapter3/quarto-menina.png');
-    this.load.image('phase3-party', '/assets/chapter3/salao-festa.png');
-    this.load.image('phase4-church', '/assets/chapter4/igreja-casamento.png');
-    this.load.image('phase4-priest', '/assets/chapter4/padre.png');
+    this.load.image('phase3-room-boy', 'assets/chapter3/quarto-menino.png');
+    this.load.image('phase3-room-girl', 'assets/chapter3/quarto-menina.png');
+    this.load.image('phase3-party', 'assets/chapter3/salao-festa.png');
+    this.load.image('phase4-church', 'assets/chapter4/igreja-casamento.png');
+    this.load.image('phase4-priest', 'assets/chapter4/padre.png');
     for (let i = 1; i <= 6; i++) {
-      this.load.image(`phase4-suit-${i}`, `/assets/chapter4/terno-${i}.png`);
-      this.load.image(`phase4-dress-${i}`, `/assets/chapter4/vestido-${i}.png`);
+      this.load.image(`phase4-suit-${i}`, `assets/chapter4/terno-${i}.png`);
+      this.load.image(`phase4-dress-${i}`, `assets/chapter4/vestido-${i}.png`);
     }
-    this.load.image('phase4-future-porch', '/assets/chapter4/future/varanda.png');
-    this.load.image('phase4-old-jeferson', '/assets/chapter4/future/idoso-jeferson-fonte.png');
-    this.load.image('phase4-old-janaina', '/assets/chapter4/future/idosa-janaina-fonte.png');
-    this.load.image('phase4-new-wife', '/assets/chapter4/future/nova-esposa-fonte.png');
-    this.load.image('phase4-new-child', '/assets/chapter4/future/filho-nova-familia-fonte.png');
+    this.load.image('phase4-future-porch', 'assets/chapter4/future/varanda.png');
+    this.load.image('phase4-old-jeferson', 'assets/chapter4/future/idoso-jeferson-fonte.png');
+    this.load.image('phase4-old-janaina', 'assets/chapter4/future/idosa-janaina-fonte.png');
+    this.load.image('phase4-new-wife', 'assets/chapter4/future/nova-esposa-fonte.png');
+    this.load.image('phase4-new-child', 'assets/chapter4/future/filho-nova-familia-fonte.png');
   }
 
   create() {
